@@ -1,0 +1,6 @@
+{
+  "name": "Ghost Dot Multiplayer",
+  "description": "A terrifying full-stack online co-op escape horror game with real-time room matchmaking, interactive sound ripples, dynamic flashlights, server-authoritative Ghost AI, and Gemini AI spirit box.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
